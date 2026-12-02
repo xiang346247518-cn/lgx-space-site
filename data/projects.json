@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-06T01:22:24Z",
+  "updatedAt": "2026-12-02T13:09:07Z",
   "note": "描述保留 PDF 原文（仅合并排版换行）。年份仅在 LinkedIn 同名项目有明确日期时填写；没有日期的项目保留空值。PDF 为用户资料，不作为网站公开下载链接。",
   "projects": [
     {
       "id": "exhibition-building-1",
-      "name": "常州比亚迪全品牌旗舰店",
+      "name": "中国最大比亚迪全品牌中心——常州比亚迪全品牌旗舰店",
       "englishName": "Changzhou BYD Full-Brand Flagship Store",
       "year": "2024–present",
       "date": "2024年3月 – 现在",
@@ -25,7 +25,7 @@
       "linkedinUrl": "https://www.linkedin.com/pulse/%E5%B8%B8%E5%B7%9E%E6%AF%94%E4%BA%9A%E8%BF%AA%E5%85%A8%E5%93%81%E7%89%8C%E6%97%97%E8%88%B0%E5%BA%97-changzhou-byd-full-brand-flagship-store-%E5%9B%BD%E7%A5%A5-%E5%90%95-loi5e/",
       "translations": {
         "zh": {
-          "name": "常州比亚迪全品牌旗舰店",
+          "name": "中国最大比亚迪全品牌中心——常州比亚迪全品牌旗舰店",
           "location": "中国 · 江苏省常州市钟楼区",
           "description": "全国最大比亚迪全品牌中心，2026年10月17日正式营业。项目位于江苏省常州市钟楼区，由比亚迪集团开发，总建筑面积约 27,000 平方米，计划投资 3 亿元。它将成为江苏省首个以最高标准整合比亚迪全部品牌的旗舰店，集汽车知识推广、品牌历史展示、企业文化展示、科技体验、汽车展示、销售与维修保养于一体。"
         },
@@ -34,13 +34,13 @@
           "description": "The project is located in Zhonglou District, Changzhou City, Jiangsu Province. Developed by BYD Group, it has a total construction area of approximately 27,000 square meters with a planned investment of 300 million yuan. It will be the first flagship store in Jiangsu Province that integrates all BYD brands with the highest standards, combining functions such as automobile knowledge promotion, brand history exhibition, corporate culture display, technology experience, car exhibition, sales, and maintenance. The project is currently under construction and is expected to be completed by the end of 2025."
         }
       },
-      "imageCount": 8,
+      "imageCount": 6,
       "galleryBundle": "data/gallery/exhibition-building-1.json",
       "album": "assets/albums/exhibition-building-1.json",
       "featured": true,
       "order": 0,
       "published": true,
-      "revision": "1793879562047855500",
+      "revision": "1796216939391570200",
       "categoryId": "exhibition",
       "majorCategory": "public"
     },
