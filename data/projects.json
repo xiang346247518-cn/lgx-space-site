@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:36:04Z",
+  "updatedAt": "2026-12-03T01:44:51Z",
   "note": "描述保留 PDF 原文（仅合并排版换行）。年份仅在 LinkedIn 同名项目有明确日期时填写；没有日期的项目保留空值。PDF 为用户资料，不作为网站公开下载链接。",
   "projects": [
     {
@@ -84,7 +84,7 @@
     },
     {
       "id": "office-1",
-      "name": "虹桥世界中心",
+      "name": "上海虹桥世界中心",
       "englishName": "LM Hongqiao World Center",
       "year": null,
       "date": "",
@@ -101,7 +101,7 @@
       "linkedinUrl": "",
       "translations": {
         "zh": {
-          "name": "虹桥世界中心",
+          "name": "上海虹桥世界中心",
           "location": "上海",
           "description": "虹桥世界中心位于上海枢纽地带的虹桥商务区。设计回应国家会展中心（NECC）的四叶草理念，以连贯的建筑组织引导流线，形成向日葵般的布局。花心与国家会展中心的中心相对应，形成具有高度辨识度的建筑群。"
         },
@@ -116,7 +116,7 @@
       "featured": true,
       "order": 2,
       "published": true,
-      "revision": "1792233562473103300",
+      "revision": "1796262289266038900",
       "categoryId": "office",
       "majorCategory": "public"
     },
