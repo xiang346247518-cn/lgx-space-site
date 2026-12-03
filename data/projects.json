@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:44:51Z",
+  "updatedAt": "2026-12-03T02:01:10Z",
   "note": "描述保留 PDF 原文（仅合并排版换行）。年份仅在 LinkedIn 同名项目有明确日期时填写；没有日期的项目保留空值。PDF 为用户资料，不作为网站公开下载链接。",
   "projects": [
     {
@@ -48,7 +48,7 @@
       "id": "hotel-apartment-1",
       "name": "绍兴苏宁希尔顿酒店",
       "englishName": "Shaoxing Suning Hilton Hotel",
-      "year": null,
+      "year": "2026",
       "date": "",
       "location": "Shaoxing",
       "category": "居住与酒店",
@@ -65,7 +65,7 @@
         "zh": {
           "name": "绍兴苏宁希尔顿酒店",
           "location": "绍兴",
-          "description": "项目位于浙江省绍兴市，是希尔顿集团旗下建筑面积约 38,000 平方米的酒店，定位为整合高端酒店服务、商务会议与办公功能的地标建筑。原始资料记载：项目已经完成。"
+          "description": "已经正式营业，项目位于浙江省绍兴市，是希尔顿集团旗下建筑面积约 38,000 平方米的酒店，定位为整合高端酒店服务、商务会议与办公功能的地标建筑。"
         },
         "en": {
           "location": "Shaoxing",
@@ -78,7 +78,7 @@
       "featured": true,
       "order": 1,
       "published": true,
-      "revision": "1793874617393082800",
+      "revision": "1796263267593211300",
       "categoryId": "living-hospitality",
       "majorCategory": "living"
     },
